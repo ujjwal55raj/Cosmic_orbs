@@ -1,0 +1,66 @@
+{
+  "schema": [
+    {
+      "name": "baseTrailSpeed",
+      "type": "number",
+      "label": "Base Trail Speed",
+      "default": 205,
+      "min": 140,
+      "max": 320,
+      "step": 10
+    },
+    {
+      "name": "gravity",
+      "type": "number",
+      "label": "Jump Gravity",
+      "default": 1850,
+      "min": 1300,
+      "max": 2500,
+      "step": 50
+    },
+    {
+      "name": "fruitBuffDurationSec",
+      "type": "number",
+      "label": "Fruit Boost (s)",
+      "default": 6.0,
+      "min": 3.0,
+      "max": 10.0,
+      "step": 0.5
+    },
+    {
+      "name": "victoryDistanceM",
+      "type": "number",
+      "label": "Victory Distance (m)",
+      "default": 1000,
+      "min": 500,
+      "max": 2000,
+      "step": 100
+    },
+    {
+      "name": "defaultMusicVolume",
+      "type": "number",
+      "label": "Music Volume",
+      "default": 0.28,
+      "min": 0,
+      "max": 1,
+      "step": 0.04
+    },
+    {
+      "name": "defaultSfxVolume",
+      "type": "number",
+      "label": "SFX Volume",
+      "default": 0.56,
+      "min": 0,
+      "max": 1,
+      "step": 0.04
+    }
+  ],
+  "values": {
+    "baseTrailSpeed": 205,
+    "gravity": 1850,
+    "fruitBuffDurationSec": 6.0,
+    "victoryDistanceM": 1000,
+    "defaultMusicVolume": 0.28,
+    "defaultSfxVolume": 0.56
+  }
+}
